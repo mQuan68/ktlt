@@ -1,0 +1,206 @@
+{
+  "level": "THCS",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "THCS-01",
+      "topic": "Hệ nhị phân",
+      "prompt": "Số thập phân 13 biểu diễn ở hệ nhị phân là gì?",
+      "options": ["1101", "1011", "1110"],
+      "answer_index": 0,
+      "explanation": "13 = 8 + 4 + 1 = 1*2^3 + 1*2^2 + 0*2^1 + 1*2^0 nên viết là 1101."
+    },
+    {
+      "id": "THCS-02",
+      "topic": "Đơn vị đo thông tin",
+      "prompt": "1 Byte bằng bao nhiêu bit?",
+      "options": ["4 bit", "8 bit", "16 bit"],
+      "answer_index": 1,
+      "explanation": "Theo quy ước chuẩn trong Tin học, 1 Byte luôn gồm 8 bit."
+    },
+    {
+      "id": "THCS-03",
+      "topic": "Hệ nhị phân",
+      "prompt": "Số nhị phân 1010 đổi sang hệ thập phân bằng bao nhiêu?",
+      "options": ["8", "10", "12"],
+      "answer_index": 1,
+      "explanation": "1010 (nhị phân) = 1*8 + 0*4 + 1*2 + 0*1 = 10."
+    },
+    {
+      "id": "THCS-04",
+      "topic": "Đơn vị đo thông tin",
+      "prompt": "1 KB (Kilobyte) theo hệ nhị phân tiêu chuẩn bằng bao nhiêu Byte?",
+      "options": ["1000 Byte", "1024 Byte", "512 Byte"],
+      "answer_index": 1,
+      "explanation": "1 KB = 2^10 Byte = 1024 Byte."
+    },
+    {
+      "id": "THCS-05",
+      "topic": "Hệ nhị phân",
+      "prompt": "Với 3 bit, ta biểu diễn được tối đa bao nhiêu trạng thái khác nhau?",
+      "options": ["6 trạng thái", "8 trạng thái", "9 trạng thái"],
+      "answer_index": 1,
+      "explanation": "Mỗi bit có 2 trạng thái (0 hoặc 1), nên 3 bit tạo ra 2^3 = 8 trạng thái."
+    },
+    {
+      "id": "THCS-06",
+      "topic": "Biểu thức logic",
+      "prompt": "Phép toán logic AND giữa 'Đúng' và 'Sai' cho kết quả nào?",
+      "options": ["Đúng", "Sai", "Không xác định"],
+      "answer_index": 1,
+      "explanation": "Phép AND chỉ cho kết quả Đúng khi tất cả các mệnh đề thành phần đều Đúng."
+    },
+    {
+      "id": "THCS-07",
+      "topic": "Biểu thức logic",
+      "prompt": "Phép toán logic OR giữa 'Sai' và 'Đúng' cho kết quả nào?",
+      "options": ["Đúng", "Sai", "Bằng 0"],
+      "answer_index": 0,
+      "explanation": "Phép OR cho kết quả Đúng khi có ít nhất một vế nhận giá trị Đúng."
+    },
+    {
+      "id": "THCS-08",
+      "topic": "Biểu thức logic",
+      "prompt": "Phủ định NOT của biểu thức (5 > 3) có giá trị logic là gì?",
+      "options": ["Đúng", "Sai", "5"],
+      "answer_index": 1,
+      "explanation": "5 > 3 là Đúng nên NOT(5 > 3) cho kết quả Sai."
+    },
+    {
+      "id": "THCS-09",
+      "topic": "Biểu thức logic",
+      "prompt": "Điều kiện (x >= 5) AND (x <= 10) đúng với giá trị x nào sau đây?",
+      "options": ["x = 4", "x = 7", "x = 11"],
+      "answer_index": 1,
+      "explanation": "Chỉ có x = 7 thỏa mãn đồng thời cả hai điều kiện lớn hơn hoặc bằng 5 và nhỏ hơn hoặc bằng 10."
+    },
+    {
+      "id": "THCS-10",
+      "topic": "Biểu thức logic",
+      "prompt": "Trong lập trình, kiểu dữ liệu chỉ nhận hai giá trị True hoặc False gọi là gì?",
+      "options": ["Integer", "Boolean", "String"],
+      "answer_index": 1,
+      "explanation": "Kiểu Boolean (lô-gic) chuyên dùng để lưu hai trạng thái True (Đúng) và False (Sai)."
+    },
+    {
+      "id": "THCS-11",
+      "topic": "Thuật toán",
+      "prompt": "Cấu trúc điều khiển nào cho phép chọn nhánh lệnh dựa trên một điều kiện?",
+      "options": ["Cấu trúc tuần tự", "Cấu trúc rẽ nhánh", "Cấu trúc khai báo"],
+      "answer_index": 1,
+      "explanation": "Cấu trúc rẽ nhánh (Nếu... thì... ngược lại...) chọn hướng thực thi dựa trên điều kiện đúng/sai."
+    },
+    {
+      "id": "THCS-12",
+      "topic": "Thuật toán",
+      "prompt": "Khi biết trước chính xác số lần lặp (ví dụ 10 lần), ta nên dùng loại vòng lặp nào?",
+      "options": ["Lặp với số lần biết trước", "Rẽ nhánh đơn", "Không cần vòng lặp"],
+      "answer_index": 0,
+      "explanation": "Vòng lặp với số lần biết trước (như for) gọn gàng và tránh lỗi lặp vô hạn."
+    },
+    {
+      "id": "THCS-13",
+      "topic": "Thuật toán",
+      "prompt": "Lỗi 'InfiniteLoop' (vòng lặp vô hạn) xảy ra khi nào?",
+      "options": ["Điều kiện dừng không bao giờ đạt", "Biến đặt tên bằng chữ thường", "Chương trình quá ngắn"],
+      "answer_index": 0,
+      "explanation": "Nếu điều kiện lặp luôn đúng và không thay đổi tới ngưỡng dừng, vòng lặp sẽ chạy mãi."
+    },
+    {
+      "id": "THCS-14",
+      "topic": "Thuật toán",
+      "prompt": "Trong lưu đồ thuật toán, hình thoi thường được dùng để biểu diễn bước nào?",
+      "options": ["Bắt đầu / Kết thúc", "Kiểm tra điều kiện", "Nhập / Xuất dữ liệu"],
+      "answer_index": 1,
+      "explanation": "Hình thoi biểu diễn khối kiểm tra điều kiện với hai nhánh Đúng và Sai."
+    },
+    {
+      "id": "THCS-15",
+      "topic": "Thuật toán",
+      "prompt": "Thuật toán tìm kiếm nhị phân yêu cầu dãy dữ liệu đầu vào phải có tính chất gì?",
+      "options": ["Đã được sắp xếp", "Toàn số chẵn", "Không quá 10 phần tử"],
+      "answer_index": 0,
+      "explanation": "Tìm kiếm nhị phân chia đôi phạm vi tìm nên bắt buộc danh sách đã sắp xếp thứ tự."
+    },
+    {
+      "id": "THCS-16",
+      "topic": "An toàn thông tin",
+      "prompt": "Mật khẩu nào sau đây được đánh giá là mạnh và an toàn nhất?",
+      "options": ["12345678", "ngaySinh2012", "K3rn#l!94vQ"],
+      "answer_index": 2,
+      "explanation": "Mật khẩu mạnh kết hợp chữ hoa, chữ thường, số, ký tự đặc biệt và không chứa thông tin cá nhân."
+    },
+    {
+      "id": "THCS-17",
+      "topic": "An toàn thông tin",
+      "prompt": "Hành vi gửi tin nhắn giả mạo ngân hàng có đường link lạ để đánh cắp mật khẩu gọi là gì?",
+      "options": ["Phishing (Lừa đảo)", "Backup (Sao lưu)", "Debugging (Gỡ lỗi)"],
+      "answer_index": 0,
+      "explanation": "Phishing là hình thức giả mạo tổ chức uy tín nhằm lừa người dùng cung cấp thông tin nhạy cảm."
+    },
+    {
+      "id": "THCS-18",
+      "topic": "An toàn thông tin",
+      "prompt": "Khi nhận được tệp đính kèm lạ từ email không rõ nguồn gốc, em nên làm gì?",
+      "options": ["Mở xem ngay cho biết", "Không mở và xóa/báo cáo", "Gửi tiếp cho cả lớp"],
+      "answer_index": 1,
+      "explanation": "Tệp lạ có thể chứa mã độc (malware); tuyệt đối không tải hay mở khi chưa xác minh."
+    },
+    {
+      "id": "THCS-19",
+      "topic": "An toàn thông tin",
+      "prompt": "Tường lửa (Firewall) trong hệ thống máy tính có vai trò chính là gì?",
+      "options": ["Tăng độ sáng màn hình", "Kiểm soát và lọc lưu lượng mạng", "Nén tập tin hình ảnh"],
+      "answer_index": 1,
+      "explanation": "Firewall giám sát và chặn các kết nối mạng trái phép dựa trên bộ quy tắc bảo mật."
+    },
+    {
+      "id": "THCS-20",
+      "topic": "An toàn thông tin",
+      "prompt": "Biện pháp nào giúp bảo vệ tài khoản ngay cả khi bị lộ mật khẩu?",
+      "options": ["Xác thực hai yếu tố (2FA)", "Đặt tên đăng nhập ngắn", "Tắt phần mềm diệt virus"],
+      "answer_index": 0,
+      "explanation": "Xác thực hai yếu tố (2FA) yêu cầu thêm mã OTP hoặc thiết bị xác nhận ngoài mật khẩu."
+    },
+    {
+      "id": "THCS-21",
+      "topic": "Phần cứng & Hệ thống",
+      "prompt": "Bộ nhớ nào lưu dữ liệu tạm thời khi chương trình đang chạy và mất đi khi tắt máy?",
+      "options": ["RAM", "Ổ cứng SSD", "USB"],
+      "answer_index": 0,
+      "explanation": "RAM là bộ nhớ truy cập ngẫu nhiên khả biến, lưu dữ liệu tiến trình đang chạy."
+    },
+    {
+      "id": "THCS-22",
+      "topic": "Phần cứng & Hệ thống",
+      "prompt": "Thành phần nào được xem là 'bộ não' thực hiện tính toán và điều khiển máy tính?",
+      "options": ["CPU", "Chuột máy tính", "Loa ngoài"],
+      "answer_index": 0,
+      "explanation": "CPU (Bộ xử lý trung tâm) đảm nhiệm thực thi các lệnh chương trình."
+    },
+    {
+      "id": "THCS-23",
+      "topic": "Mạng máy tính",
+      "prompt": "Giao thức HTTPS khác HTTP ở điểm quan trọng nào?",
+      "options": ["Có mã hóa dữ liệu truyền tải", "Chỉ chạy được ban đêm", "Không cần Internet"],
+      "answer_index": 0,
+      "explanation": "Chữ S (Secure) trong HTTPS thể hiện kết nối được mã hóa bằng TLS/SSL."
+    },
+    {
+      "id": "THCS-24",
+      "topic": "Phần mềm",
+      "prompt": "Hệ điều hành (Windows, Linux, macOS) thuộc nhóm phần mềm nào?",
+      "options": ["Phần mềm hệ thống", "Phần mềm trò chơi", "Trình duyệt web"],
+      "answer_index": 0,
+      "explanation": "Hệ điều hành quản lý phần cứng và tạo môi trường cho các phần mềm ứng dụng hoạt động."
+    },
+    {
+      "id": "THCS-25",
+      "topic": "Mạng máy tính",
+      "prompt": "Thiết bị nào giúp kết nối mạng nội bộ gia đình với mạng Internet?",
+      "options": ["Router / Modem", "Máy in phun", "Bàn phím cơ"],
+      "answer_index": 0,
+      "explanation": "Router định tuyến gói tin giữa mạng cục bộ (LAN) và mạng diện rộng Internet."
+    }
+  ]
+}

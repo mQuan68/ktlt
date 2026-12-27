@@ -1,0 +1,7 @@
+# Yêu cầu Python >= 3.10 (khuyến nghị Python 3.12 để tương thích wheel tốt nhất)
+pygame-ce>=2.5.0
+matplotlib>=3.9.0
+
+# Kiểm thử và kiểm tra tuân thủ PEP 8
+pytest>=8.0.0
+ruff>=0.8.0
